@@ -3,7 +3,7 @@
 
 package:
   name: r-wheatmap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1345b6138ab441bc54fdf0b550260ea9423d733e189680627e9c8fecb28dc51b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
